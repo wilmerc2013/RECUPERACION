@@ -1,0 +1,28 @@
+{
+  "generated_at": "2025-11-27T23:29:55.003597",
+  "records": 52,
+  "total_sales": 71185000.0,
+  "total_quantity": 162,
+  "top_products": [
+    {
+      "product": "Laptop Pro X3",
+      "sales": 18000000
+    },
+    {
+      "product": "Laptop Pro X1",
+      "sales": 16250000
+    },
+    {
+      "product": "Laptop Pro X2",
+      "sales": 14000000
+    },
+    {
+      "product": "Monitor Curvo 34\"",
+      "sales": 2400000
+    },
+    {
+      "product": "Monitor 32\"",
+      "sales": 1800000
+    }
+  ]
+}
